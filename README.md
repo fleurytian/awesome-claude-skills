@@ -281,6 +281,18 @@ Skill 会按步骤问你独特内容(文件名 / URL / 函数名),grep 所有 js
 
 ---
 
+### 5️⃣ Tencent Admuse Skill
+**腾讯开源的广告视频生成 Skill 包**
+
+[Tencent/Admuse](https://github.com/Tencent/Admuse)：给一张产品图 + 一句 prompt，产出可直接投放的高转化广告视频。核心资产是"投放经验"的 skill 化——123 个真实跑赢的 ad samples、119 个 consumer personas、10 个 skills、80+ 特效、6 种 caption 风格；配套 arXiv 论文（2612.28881）与开源权重。
+
+```bash
+npx skills add tencent/admuse   # 装进 Claude Code / Codex / WorkBuddy
+```
+
+- 仓库：https://github.com/Tencent/Admuse（Apache-2.0）
+- Demo：https://tencent.github.io/Admuse/?lang=en
+
 ## 📈 更新日志
 
 ### McKinsey Consultant
